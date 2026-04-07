@@ -1,6 +1,7 @@
 ---
 name: agent-architecture-advisor
 description: "Agent 架构选型、评估与演进指导。当用户提到 agent 架构设计、多智能体选型、工作流模式选择、agentic system 设计、评估现有 agent 系统合理性、agent 架构从简单到复杂的演进路径规划时，必须使用此 skill。即使用户只是在讨论'该用几个 agent'、'要不要拆成多个 agent'、'工作流还是 agent'这类问题，也应触发此 skill。"
+source: "https://www.anthropic.com/engineering/building-effective-agents"
 ---
 
 # Agent 架构顾问
